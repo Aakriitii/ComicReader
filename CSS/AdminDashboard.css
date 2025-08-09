@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #dcece8;
+}
+
+.header {
+    top: 0;
+    position: sticky; 
+}
+
+.footer {
+    bottom: 0;
+}
+
+.sidenav {
+    height: auto;
+    width: 200px;
+    position:fixed;
+    left: 0;
+    top: 15%;
+    background-color: #d2d0db;
+    /* overflow-x: hidden; */
+    /* padding-top: 20px; */
+    border-radius: 20px;
+    color: black;
+    margin-top: 40px;
+}
+
+.sidenav a {
+    padding: 10px 15px;
+    text-decoration: none;
+    font-size: 18px;
+    color: black;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.sidenav a:hover {
+    background-color: bisque;
+}
+
+.sidenav a i {
+    margin-right: 10px;
+}
+
+.main {
+    margin-left: 200px;
+    padding: 20px;
+    padding-top: 60px; 
+    padding-bottom: 60px; 
+    flex: 1;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    background: #ededed;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    width: 30%;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.card {
+    background: #;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 10px;
+    overflow: hidden;
+    width: calc(20% - 20px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 10px;
+}
+
+.card-title {
+    font-size: 16px;
+    margin: 0;
+    text-decoration: none;
+}
+
+.warning-message {
+    background-color: #ffdddd;
+    border-left: 6px solid #f44336;
+    margin-bottom: 15px;
+    padding: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td {
+    border: 1px solid black;
+}
+
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #d9e0a4;
+}
+
+th.sortable:hover {
+    cursor: pointer;
+    background-color: #ddd;
+}
+
+#reports, #user-list {
+    margin-left: 25%;
+    margin-bottom: 30px;
+}
+
+#user-list .delete {
+    color: red;
+    text-decoration: none;
+}
+
+#user-list a {
+    text-decoration: none;
+}

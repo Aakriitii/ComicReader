@@ -1,0 +1,173 @@
+.container {
+    display: flex;
+    flex-direction: row; 
+}
+
+.container .container-left {
+    width: 300px;
+    min-height: 100vh; 
+    background-color: #f4debb;
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container .container-right {
+    flex-grow: 1;
+    min-height: 100vh;
+    background-color: #fefce4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.profile {
+    border-radius: 20px;
+    padding: 20px;
+    background-color: bisque;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 250px; 
+}
+
+.profile img {
+    height: 150px;
+    width: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.profile h3 {
+    margin: 10px 0;
+    font-size: 22px;
+    color: black;
+}
+
+.profile p {
+    margin-top: 15px;
+    color: black;
+    font-size: 16px;
+}
+
+.profile p a {
+    color: red;
+}
+
+.profile p a:hover {
+    text-decoration: underline;
+}
+
+.profile .btn {
+    padding: 10px;
+    text-decoration: none;
+}
+
+.user-activities {
+    width: 100%;
+    max-width: 800px;
+}
+
+.user-activities h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.comics-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; 
+}
+
+.comic-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.comic-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.comic-item h4 {
+    margin: 10px 0 0 0;
+    font-size: 18px;
+    text-align: center;
+}
+a {
+    text-decoration: none;
+}
+.bookmark-table {
+    width: 100%;
+}
+
+.bookmark-table th, .bookmark-table td {
+    border: 1px solid #ddd;
+}
+
+.bookmark-table th, .bookmark-table td {
+    padding: 8px;
+    text-align: left;
+}
+
+.bookmark-table th {
+    background-color: #cfb095;
+}
+
+/* .bookmark-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.bookmark-table tr:hover {
+    background-color: #f1f1f1;
+} */
+
+.delete-btn {
+    color: red;
+    text-decoration: none;
+}
+
+.delete-btn:hover {
+    text-decoration: underline;
+}
+
+.user-warnings {
+    width: 100%;
+    max-width: 800px;
+    margin-bottom: 20px;
+}
+
+.user-warnings h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.user-warnings p {
+    color: black;
+    font-size: 16px;
+}
+
+.warning-item {
+    background-color: #fff3cd;
+    border: 1px solid #ffeeba;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.warning-item p {
+    margin: 0;
+    color: #856404;
+}

@@ -1,0 +1,94 @@
+.header {
+    /* overflow: hidden; */
+    background-color: #cfb095;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  #btn_new { 
+    border-radius: 10px;
+    background-color: cadetblue;
+    color: black;
+  }
+  
+  #btn_new:hover {
+    background-color: blanchedalmond;
+    color: black;
+  }
+  
+  .header a {
+    color: black;
+    text-align: center;
+    padding: 12px;
+    text-decoration: none;
+    font-size: 1rem;
+    border-radius: 4px;
+  }
+  
+  .header a i.fas {
+    font-size: 1.5rem;
+    margin-top: 3px;
+  }
+  
+  .header a.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+  }
+  
+  .header a:hover {
+    color: rgb(243, 243, 236);
+  }
+  
+  .header-right {
+    /* padding: 0px 30px; */
+    display: flex;
+    float: right;
+    align-items: center;
+  }
+  
+  .search {
+    display: flex;
+    align-items: center;
+    padding: 5px;
+    border-radius: 5px;
+    background: azure;
+    transition: box-shadow 0.25s;
+  }
+  
+  .search-icon {
+    margin: 0;
+    cursor: pointer;
+  }
+  
+  .search:focus-within {
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.75);
+  }
+  
+  .search-input {
+    font-size: 1rem;
+    color: black;
+    margin-left: 10px;
+    outline: none;
+    border: none;
+    background: transparent;
+    flex: 1;
+  }
+  
+  .search-input::placeholder,
+  .search-icon {
+    color: rgba(0, 0, 0, 0.25);
+  }
+  
+  .checkbtn {
+    font-size: 30px;
+    color: black;
+    float: right;
+    line-height: 80px;
+    margin-right: 40px;
+    cursor: pointer;
+    display: none;
+  }
+  
+  #check {
+    display: none;
+  }

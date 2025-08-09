@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+DE+Grund:wght@100..400&display=swap');
+
+body {
+  font-family: 'Playwrite DE Grund', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header {
+  background: url(../UsedImages/Header_Background4.png) no-repeat center center;
+  background-size: cover;
+  /* background-position: ce/nter top; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border-bottom: 2px solid #ccc;
+  position: relative;
+  height: auto;
+  margin-bottom: 0;
+}
+
+.search{
+  background-color: none;
+}
+
+.header-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 10px;
+}
+
+.header-left .logo {
+  font-family: 'Playwrite DE Grund', sans-serif;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+}
+
+.header-left .fa-home {
+  font-size: 3rem; 
+  color: black;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.header-right a,
+.header-right button,
+.header-right input,
+.header-right form,
+.header-right span {
+  font-family: 'Playwrite DE Grund', sans-serif; 
+}
+
+.header-right a {
+  color: black;
+  text-decoration: none;
+  padding: 10px 15px;
+  font-size: 1rem;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.header-right a:hover {
+  background-color: blanchedalmond;
+  color: black;
+}
+/* 
+.header-right #btn_new {
+  border-radius: 10px;
+  background-color: cadetblue;
+  color: black;
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+} */
+
+/* .header-right #btn_new:hover {
+  background-color: blanchedalmond;
+  color: black;
+} */
+
+.header-right .search {
+  display: flex;
+  align-items: center;
+  background-color: none;
+  border-radius: 5px;
+  padding: 5px;
+  margin-left: 15px;
+  border: 1px solid black;
+}
+
+.header-right .search-input {
+  border: none;
+  outline: none;
+  padding: 5px;
+  font-size: 1rem;
+  background-color: transparent;
+  flex: 1;
+}
+
+.header-right .search-icon {
+  cursor: pointer;
+  color: rgba(0, 0, 0, 0.25);
+}
+
+.header-right .profile-name {
+  margin-left: 5px;
+  font-size: 0.75rem;
+}
+
+.header-right .fa-user-circle {
+  font-size: 3rem; 
+}
+
+.checkbtn {
+  display: none;
+}
+
+@media screen and (max-width: 881px) {
+  .header {
+    flex-direction: column;
+  }
+
+  .header-left {
+    width: 100%;
+    align-items: flex-start;
+    padding: 10px 0;
+  }
+
+  .header-left .fa-home {
+    display: none;
+  }
+
+  .header-right {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #cfb095;
+    width: 100%;
+    padding: 10px 20px;
+  }
+
+  .header-right a {
+    width: 100%;
+    text-align: left;
+    padding: 10px 20px;
+  }
+
+  .header-right #btn_new {
+    width: 100%;
+    text-align: left;
+  }
+
+  .header-right .search {
+    width: 100%;
+    padding: 10px 0;
+  }
+
+  .checkbtn {
+    display: block;
+    font-size: 30px;
+    color: black;
+    cursor: pointer;
+  }
+
+  #check:checked ~ .header-right {
+    display: flex;
+  }
+}
+
+#check {
+  display: none;
+}
